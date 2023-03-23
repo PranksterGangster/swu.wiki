@@ -10,7 +10,7 @@ Navigage to the Windows search bar, type **cmd**, and press enter. After that, t
 
 ### I can see everything!
 
-Here you can see information in this format:
+Here you can see example information in this format:
 
 |Key|Value|
 |-|-|
@@ -19,6 +19,6 @@ Here you can see information in this format:
 |Subnet Mask|255.255.255.1|
 |Default Gateway|128.122.6.9|
 
-Example result:
+Example redacted result:
 
 ![temp_delete](https://user-images.githubusercontent.com/37193765/227233279-365a6f24-163b-4b61-9241-0e8138273a8f.png)
