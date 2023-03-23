@@ -4,4 +4,4 @@
 
 [Tree](The-tree-command)
 
-[Ipconfig](Ipconfig)
+[Ipconfig](The-IPconfig-command)
