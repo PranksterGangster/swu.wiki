@@ -2,6 +2,6 @@
 
 [Home page](Home)
 
-[Tree](The_tree_command)
+[Tree](The-tree-command)
 
 [Ipconfig](Ipconfig)
