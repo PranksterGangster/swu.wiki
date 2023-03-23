@@ -19,3 +19,4 @@ Here you can see information in this format:
 
 Example result:
 
+![temp_delete](https://user-images.githubusercontent.com/37193765/227233279-365a6f24-163b-4b61-9241-0e8138273a8f.png)
