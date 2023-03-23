@@ -12,7 +12,7 @@ Navigage to the Windows search bar, type **cmd**, and press enter. After that, t
 
 Here you can see information in this format:
 
-
+|Key|Value|
 |-|-|
 |Connection-specific DNS Suffix|example.com|
 |IPv4 Address|13.12.8.250|
