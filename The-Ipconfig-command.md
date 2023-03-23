@@ -11,7 +11,7 @@ Navigage to the Windows search bar, type **cmd**, and press enter. After that, t
 ### I can see everything!
 
 Here you can see information in this format:
-|-----|-----|
+|-----------------------|-----------------------|
 |Connection-specific DNS Suffix|example.com|
 |IPv4 Address|13.12.8.250|
 |Subnet Mask|255.255.255.1|
