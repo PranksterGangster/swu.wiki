@@ -2,4 +2,4 @@
 
 [Home page](Home)
 
-['tree' command](The 'tree' command)
+['tree' command](The tree command)
