@@ -1,4 +1,5 @@
 # Navigation
 
-[Home page](Home.md)
+[Home page](Home)
+
 [First page](first)
