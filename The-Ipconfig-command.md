@@ -12,5 +12,6 @@ Navigage to the Windows search bar, type **cmd**, and press enter. After that, t
 
 Here you can see information in this format:
 |a|b|
+|-|-|
 |c|d|
 |e|f|
