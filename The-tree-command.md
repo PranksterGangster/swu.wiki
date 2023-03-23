@@ -8,4 +8,6 @@ To use it simply open up the _command prompt_, type `tree`, and hit ENTER.
 ## Wow! What just happened?
 
 You just listed all the directories and their connections of your file system. It is structured like a _tree_, hence the name.
+
+_Example result:_
 ![temp_delete](https://user-images.githubusercontent.com/37193765/227228569-11d8619c-32a7-4fc3-b698-85fb1f173626.png)
