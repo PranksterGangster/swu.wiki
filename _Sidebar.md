@@ -15,3 +15,5 @@
 [Hostname](The-Hostname-command)
 
 [Ver](The-Ver-command)
+
+[Whoami](The-Whoami-command)
