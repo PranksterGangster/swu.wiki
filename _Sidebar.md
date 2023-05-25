@@ -19,3 +19,5 @@
 [Whoami](The-Whoami-command)
 
 [Net Accounts](The-Net-Accounts-command)
+
+[Net Localgroup](The-Net-Localgroup-command)
