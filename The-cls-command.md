@@ -8,3 +8,4 @@ This command does what it says - it clears everything on your command screen ter
 ![image](https://github.com/PranksterGangster/swu/assets/37193765/9ec8f0b6-4f05-4fbf-a046-9a4498a3cfbd)
 
 ### And here is a nice, tidy and pitch-black screen, ready
+![image](https://github.com/PranksterGangster/swu/assets/37193765/9102deb6-15a2-4ba3-8bfe-1e08ef3b2d16)
