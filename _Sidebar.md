@@ -11,3 +11,5 @@
 [Ping](The-Ping-command)
 
 [Netstat](The-Netstat-command)
+
+[Hostname](The-Hostname-command)
