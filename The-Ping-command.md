@@ -6,6 +6,7 @@ The *ping* command sends packets of data to a specific [IP address] on a network
 
 ### For example, let us ping the `www.google.com` domain.
 Type `ping www.google.com` and hit Enter. Result:
+
 ![image](https://github.com/PranksterGangster/swu/assets/37193765/0ef0118f-d7d8-4a51-b29a-de8c3e0bc407)
 
 _Note_: this is also a handy way to see the IP address of a domain. In this case it's `142.250.187.100`.
