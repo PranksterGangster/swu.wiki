@@ -7,3 +7,5 @@
 [Ipconfig](The-IPconfig-command)
 
 [cls](The-cls-command)
+
+[Ping](The-Ping-command)
