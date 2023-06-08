@@ -21,5 +21,3 @@
 [Net Accounts](The-Net-Accounts-command)
 
 [Net Localgroup](The-Net-Localgroup-command)
-
-[ImaloEdnoVreme](Istoriqta-zapochva)
