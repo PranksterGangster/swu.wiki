@@ -10,3 +10,4 @@ Type `ping www.google.com` and hit Enter. Result:
 ![image](https://github.com/PranksterGangster/swu/assets/37193765/0ef0118f-d7d8-4a51-b29a-de8c3e0bc407)
 
 ##### _Note: this is also a handy way to see the IP address of a domain. In this case it's `142.250.187.100`._
+![donutface](https://github.com/PranksterGangster/swu/assets/37193765/52dc0cb1-bbce-4a41-aa05-e3cc72eb2606)
